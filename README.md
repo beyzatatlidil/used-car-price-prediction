@@ -58,3 +58,19 @@ These numbers were recovered from the original notebook's saved output, not prod
 - The available written report disagrees with the notebook on model labels in the results table. This repository reports the notebook's saved values, pending verification against the original CSV and final code.
 - The limited dataset size means these benchmark results should not be interpreted as reliable present-market pricing.
 
+
+## Turkish Used-Car Market Benchmark
+
+An independent follow-up study using 385 real-world vehicle listings collected from the Turkish automotive market.
+
+- 31 vehicle brands and 37 districts
+- Five regression algorithms
+- 80/20 train-test split
+- Five-fold cross-validation
+- Leakage-aware preprocessing pipelines
+- Comparative evaluation and performance visualization
+
+[Explore the Turkish Market Benchmark](turkish_market/README.md)
+
+![Model Comparison](turkish_market/results/benchmark_comparison.png)
+
