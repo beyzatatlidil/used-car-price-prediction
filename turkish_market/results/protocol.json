@@ -1,0 +1,18 @@
+{
+  "rows": 385,
+  "train_rows": 308,
+  "test_rows": 77,
+  "seed": 42,
+  "features": [
+    "Brand",
+    "Color",
+    "District",
+    "Seller_Type",
+    "Car_Age",
+    "Kms_Driven"
+  ],
+  "target": "Selling_Price",
+  "target_unit": "TRY (asking price)",
+  "cv_folds": 5,
+  "cv_scope": "training subset only"
+}
