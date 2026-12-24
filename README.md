@@ -61,6 +61,14 @@ These numbers were recovered from the original notebook's saved output, not prod
 - `results/figures/` — figures recovered from saved notebook outputs
 - `requirements.txt` — dependency list
 
+## Interpretation of Results
+
+- MAE represents the average absolute prediction error in the dataset's target units.
+- RMSE penalizes larger prediction errors more heavily than MAE.
+- R² measures how much of the observed target variance is explained by the model.
+- XGBoost achieved the strongest performance among the five models in the archived evaluation.
+- Results from the original dataset and the Turkish market benchmark should not be compared directly without accounting for differences in data sources, target units, and preprocessing.
+
 ## Reproducibility and limitations
 
 - The dataset and exact historical package versions are not included. A fresh end-to-end execution has not yet been verified.
