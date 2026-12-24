@@ -6,6 +6,16 @@ A comparative and explainable machine learning project for predicting used-car s
 **Institution:** İzmir Katip Çelebi University — Computer Engineering  
 **Project:** Machine Learning coursework, May 2026
 
+## Quick Navigation
+
+| Resource | Description |
+|---|---|
+| [Machine Learning Notebook](car_price.ipynb) | Original modelling and evaluation workflow |
+| [Model Results](results/model_results.csv) | Archived regression performance metrics |
+| [Dataset Instructions](data/README.md) | Dataset acquisition and setup |
+| [Turkish Market Benchmark](turkish_market/README.md) | Independent follow-up study on Turkish vehicle listings |
+| [Reproducibility](#reproduce-the-workflow) | Installation and execution instructions |
+
 ## Overview
 
 - Exploratory data analysis of the 301-record CarDekho dataset
